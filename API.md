@@ -7,7 +7,7 @@ Before you can use plugin, you need to import it to your project.
 N/A
 
 ### Import with file:
-1. Download latest release file 
+1. Download [latest release file](https://github.com/ThisKarolGajda/OpEconomy/releases)
 2. Put it in Libraries to your plugin
 3. That's all!
 
