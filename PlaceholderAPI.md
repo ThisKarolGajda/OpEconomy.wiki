@@ -12,5 +12,10 @@
 - `%opeconomy_uses_code_<code>%` - Shows current uses for code
 - `%opeconomy_reward_code_<code>%` - Shows reward for entering code
 
-
 ***
+
+# Example usage of placeholders:
+### These are only examples
+ - In scoreboard plugin using `%opeconomy_money%` that will show current balance of player.
+ - In scoreboard plugin using `%opeconomy_baltop_player_position_<player_name>%` to show baltop position
+ - In everywhere using `%opeconomy_currency%` after showing money
