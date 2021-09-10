@@ -1,2 +1,6 @@
 This Wiki will show you how you can use the economy plugin: "OpEconomy".
 
+If you are a Developer you should check [this]() page.
+
+If you want use OpEconomy with PAPI Placeholders check [this]() one.
+
